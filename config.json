@@ -5,9 +5,9 @@
       "protocol": "vless",
       "settings": {
         "decryption": "none",
-        "clients": [
+        "clients":155.117.183.99;
           {
-            "id": "UID"
+            "id": "UID
           }
         ]
       },
